@@ -1,0 +1,23 @@
+# OS
+.DS_Store
+Thumbs.db
+
+# IDEs y Editores
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Logs y Builds
+logs/
+dist/
+build/
+*.log
+
+# Entorno local
+.env
+.env.local
+.env.development.local
+
+# Dependencias
+node_modules/
